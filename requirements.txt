@@ -1,0 +1,12 @@
+pinecone
+pinecone-text
+langchain
+langchain-text-splitters
+langchain-core
+langchain-google-genai
+sentence-transformers
+python-dotenv
+nltk
+requests
+unstructured
+unstructured[pdf]
